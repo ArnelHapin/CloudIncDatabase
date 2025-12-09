@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Inc Co Dashboard",
+  "description": "A modern medical appointment dashboard integrated with Supabase for Cloud Inc Co.",
+  "requestFramePermissions": []
+}
